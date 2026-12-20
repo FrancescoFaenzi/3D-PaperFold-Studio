@@ -1,0 +1,232 @@
+[
+  {
+    "id": "body",
+    "label": "Body",
+    "type": "box",
+    "dimensionsMm": [
+      52,
+      46,
+      92
+    ],
+    "positionMm": [
+      0,
+      51,
+      0
+    ],
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "parentId": null,
+    "attachFace": null,
+    "colorHex": "#D98A4E"
+  },
+  {
+    "id": "chest",
+    "label": "Fluffy Chest",
+    "type": "box",
+    "dimensionsMm": [
+      44,
+      36,
+      16
+    ],
+    "positionMm": [
+      0,
+      48,
+      54
+    ],
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "parentId": "body",
+    "attachFace": "front",
+    "colorHex": "#F7F1E3"
+  },
+  {
+    "id": "head",
+    "label": "Head",
+    "type": "box",
+    "dimensionsMm": [
+      44,
+      38,
+      38
+    ],
+    "positionMm": [
+      0,
+      93,
+      28
+    ],
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "parentId": "body",
+    "attachFace": "top",
+    "colorHex": "#D98A4E"
+  },
+  {
+    "id": "snout",
+    "label": "Snout",
+    "type": "wedge",
+    "dimensionsMm": [
+      22,
+      16,
+      20
+    ],
+    "positionMm": [
+      0,
+      82,
+      57
+    ],
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "parentId": "head",
+    "attachFace": "front",
+    "colorHex": "#F7F1E3"
+  },
+  {
+    "id": "ear_left",
+    "label": "Left Ear",
+    "type": "cone",
+    "dimensionsMm": [
+      16,
+      26,
+      16
+    ],
+    "positionMm": [
+      -13,
+      125,
+      28
+    ],
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "parentId": "head",
+    "attachFace": "top",
+    "colorHex": "#D98A4E"
+  },
+  {
+    "id": "ear_right",
+    "label": "Right Ear",
+    "type": "cone",
+    "dimensionsMm": [
+      16,
+      26,
+      16
+    ],
+    "positionMm": [
+      13,
+      125,
+      28
+    ],
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "parentId": "head",
+    "attachFace": "top",
+    "colorHex": "#D98A4E"
+  },
+  {
+    "id": "leg_fl",
+    "label": "Front Left Leg",
+    "type": "box",
+    "dimensionsMm": [
+      16,
+      28,
+      16
+    ],
+    "positionMm": [
+      -16,
+      14,
+      30
+    ],
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "parentId": "body",
+    "attachFace": "bottom",
+    "colorHex": "#F7F1E3"
+  },
+  {
+    "id": "leg_fr",
+    "label": "Front Right Leg",
+    "type": "box",
+    "dimensionsMm": [
+      16,
+      28,
+      16
+    ],
+    "positionMm": [
+      16,
+      14,
+      30
+    ],
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "parentId": "body",
+    "attachFace": "bottom",
+    "colorHex": "#F7F1E3"
+  },
+  {
+    "id": "leg_bl",
+    "label": "Back Left Leg",
+    "type": "box",
+    "dimensionsMm": [
+      16,
+      28,
+      16
+    ],
+    "positionMm": [
+      -16,
+      14,
+      -30
+    ],
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "parentId": "body",
+    "attachFace": "bottom",
+    "colorHex": "#F7F1E3"
+  },
+  {
+    "id": "leg_br",
+    "label": "Back Right Leg",
+    "type": "box",
+    "dimensionsMm": [
+      16,
+      28,
+      16
+    ],
+    "positionMm": [
+      16,
+      14,
+      -30
+    ],
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "parentId": "body",
+    "attachFace": "bottom",
+    "colorHex": "#F7F1E3"
+  }
+]
